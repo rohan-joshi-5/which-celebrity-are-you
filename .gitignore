@@ -1,1 +1,6 @@
 venv/
+data/
+celebrity_weights.pth
+class_names.json
+.gradio/
+
